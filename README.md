@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-11-30 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-11-25 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-11-25 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-11-25 |
