@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-01 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-11-30 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-11-30 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Easy | 2026-11-30 |
