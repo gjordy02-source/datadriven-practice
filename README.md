@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-01 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-12-01 |
 | [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-01 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-11-30 |
