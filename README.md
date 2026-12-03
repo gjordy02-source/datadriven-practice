@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Ranked Dict](./practice/python/the-ranked-dict) | Python | Easy | 2026-12-03 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-02 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-12-02 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-12-01 |
