@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-05 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-12-05 |
 | [The Ranked Dict](./practice/python/the-ranked-dict) | Python | Easy | 2026-12-03 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-02 |
