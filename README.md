@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-12-05 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-12-05 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-05 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-12-05 |
