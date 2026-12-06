@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-11-21 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-11-21 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-11-20 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-11-20 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-20 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-20 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-11-20 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-11-20 |
