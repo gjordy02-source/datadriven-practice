@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-02 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-12-02 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-12-01 |
-| [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-12-01 |
+| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-01 |
 | [Zip to Record](./practice/python/zip-to-record) | Python | Easy | 2026-12-01 |
 | [Batch Records](./practice/python/batch-records) | Python | Medium | 2026-12-01 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-12-01 |
