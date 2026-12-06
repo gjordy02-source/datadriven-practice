@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-11-13 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Easy | 2026-11-11 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-11-11 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-11 |
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-11 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-11 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-11-10 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-11-10 |
