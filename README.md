@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-11-19 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-17 |
 | [The Ides of March](./practice/sql/the-ides-of-march) | SQL | Medium | 2026-11-17 |
-| [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Medium | 2026-11-17 |
+| [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-11-17 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-11-17 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-17 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-11-17 |
