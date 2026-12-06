@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-25 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Easy | 2026-11-25 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-11-25 |
-| [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-11-25 |
+| [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-11-25 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-22 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-11-21 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-11-21 |
