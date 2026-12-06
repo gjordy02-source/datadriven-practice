@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-12-01 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-01 |
 | [Zip to Record](./practice/python/zip-to-record) | Python | Easy | 2026-12-01 |
-| [Batch Records](./practice/python/batch-records) | Python | Medium | 2026-12-01 |
+| [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-01 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-12-01 |
 | [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-01 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-12-01 |
