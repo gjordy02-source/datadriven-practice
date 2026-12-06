@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-11-20 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-11-20 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-11-20 |
-| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Easy | 2026-11-20 |
+| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-11-20 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-11-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-11-20 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-11-20 |
