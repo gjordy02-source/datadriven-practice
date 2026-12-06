@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Medium | 2026-11-17 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-11-17 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-17 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Easy | 2026-11-17 |
+| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-11-17 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-11-17 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-11-16 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
