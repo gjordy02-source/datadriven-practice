@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-07 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-05 |
