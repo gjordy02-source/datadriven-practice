@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-12-11 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-10 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-12-10 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-12-07 |
