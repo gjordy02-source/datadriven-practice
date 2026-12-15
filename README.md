@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-12-15 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-12-15 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
