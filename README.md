@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-12-15 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-12-12 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-12-11 |
