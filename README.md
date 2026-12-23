@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-21 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-11-20 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-20 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-20 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-20 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-11-20 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-11-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-11-20 |
