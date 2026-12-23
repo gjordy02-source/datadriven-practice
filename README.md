@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Zip to Record](./practice/python/zip-to-record) | Python | Easy | 2026-12-01 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-01 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-12-01 |
-| [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-01 |
+| [Room at the Top](./practice/python/room-at-the-top) | Python | Medium | 2026-12-01 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-12-01 |
 | [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-01 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-30 |
