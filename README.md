@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-11-11 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-11-11 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-11 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-11 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-11 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-11-10 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-11-10 |
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-11-10 |
