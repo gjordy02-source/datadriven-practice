@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-11-25 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-22 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-11-21 |
-| [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-11-21 |
+| [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-11-21 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-11-21 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-11-21 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-11-21 |
