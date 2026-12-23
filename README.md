@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-24 |
 | [The Only Difference](./practice/python/the-only-difference) | Python | Hard | 2026-10-23 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-18 |
-| [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-10-17 |
+| [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-10-17 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-10-17 |
 
 <!-- datadriven:index:end -->
