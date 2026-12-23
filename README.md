@@ -62,7 +62,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-20 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-20 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-11-20 |
-| [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-11-20 |
+| [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-11-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-11-20 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-11-20 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-11-20 |
