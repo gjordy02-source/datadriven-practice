@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-11-17 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-11-17 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-11-16 |
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-16 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-11-13 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-11-13 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-11-11 |
