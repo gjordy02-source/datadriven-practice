@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 |---|---|---|---|
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-12-17 |
 | [Normalize Name](./practice/python/normalize-name) | Python | Easy | 2026-12-15 |
-| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-12-15 |
+| [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-12-15 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-12-15 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
