@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-11-21 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-11-21 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-11-21 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-11-21 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-11-21 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-21 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-11-20 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-20 |
