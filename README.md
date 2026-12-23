@@ -73,7 +73,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-11-17 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-17 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-11-17 |
-| [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-11-17 |
+| [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-11-17 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-11-16 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-11-13 |
