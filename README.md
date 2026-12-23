@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-11-20 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-11-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-11-20 |
-| [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-11-20 |
+| [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-11-20 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-11-20 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-11-19 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-11-17 |
