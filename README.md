@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-11-17 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-11-17 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-17 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-11-17 |
+| [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-11-17 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-11-17 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-11-16 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-16 |
