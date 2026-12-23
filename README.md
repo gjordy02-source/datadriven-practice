@@ -77,7 +77,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-11-16 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-11-13 |
-| [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-11-13 |
+| [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-11-13 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-11-11 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-11-11 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-11 |
