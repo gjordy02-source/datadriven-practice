@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-11-30 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-30 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-11-25 |
-| [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-11-25 |
+| [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-11-25 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-11-25 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-25 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-11-25 |
