@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-10 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-12-10 |
 | [A Messy Split](./practice/python/a-messy-split) | Python | Hard | 2026-12-07 |
-| [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
+| [Both Sides of the Dock](./practice/python/both-sides-of-the-dock) | Python | Easy | 2026-12-07 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-07 |
 | [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-12-05 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-12-05 |
