@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-12-01 |
 | [Room at the Top](./practice/python/room-at-the-top) | Python | Medium | 2026-12-01 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-12-01 |
-| [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-01 |
+| [Down the Signal Chain](./practice/python/down-the-signal-chain) | Python | Easy | 2026-12-01 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-30 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-30 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-11-30 |
