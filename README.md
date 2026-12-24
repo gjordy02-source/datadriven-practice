@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-11-13 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-11-13 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-11-11 |
-| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-11-11 |
+| [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-11-11 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-11 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-11 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-11-10 |
