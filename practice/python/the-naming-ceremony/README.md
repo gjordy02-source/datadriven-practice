@@ -1,8 +1,8 @@
-# Zip to Record
+# The Naming Ceremony
 
-*Two lists become one record.*
+*Where you stand decides your name*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/zip_to_record)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_naming_ceremony)
 
 ## How it went
 
