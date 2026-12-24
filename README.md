@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-12-12 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-12-11 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-10 |
-| [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-12-10 |
+| [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-12-10 |
 | [A Messy Split](./practice/python/a-messy-split) | Python | Hard | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-07 |
