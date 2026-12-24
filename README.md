@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-11-10 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-11-10 |
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-11-10 |
-| [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-11-10 |
+| [Let Off Easy](./practice/sql/let-off-easy) | SQL | Medium | 2026-11-10 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-24 |
 | [The Only Difference](./practice/python/the-only-difference) | Python | Hard | 2026-10-23 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-18 |
