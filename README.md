@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-07 |
 | [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-12-05 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-12-05 |
-| [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-12-05 |
+| [Shelf Worthy](./practice/sql/shelf-worthy) | SQL | Easy | 2026-12-05 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-05 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-12-05 |
 | [Bragging Rights](./practice/python/bragging-rights) | Python | Easy | 2026-12-03 |
