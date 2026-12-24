@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [A Messy Split](./practice/python/a-messy-split) | Python | Hard | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-07 |
-| [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-05 |
+| [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-12-05 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-12-05 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-12-05 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-05 |
