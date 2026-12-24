@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-30 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-30 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-11-30 |
-| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-11-30 |
+| [Leaving So Soon](./practice/sql/leaving-so-soon) | SQL | Easy | 2026-11-30 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-30 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-11-25 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-11-25 |
