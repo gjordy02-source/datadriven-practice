@@ -69,7 +69,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_moose_7105), committ
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-11-19 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-11-17 |
 | [The Ides of March](./practice/sql/the-ides-of-march) | SQL | Easy | 2026-11-17 |
-| [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-11-17 |
+| [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-11-17 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-11-17 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-17 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-11-17 |
